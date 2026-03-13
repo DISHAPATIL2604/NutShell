@@ -1,68 +1,145 @@
-# Texer — Intelligent Multi-Format Summarization
 
-Texer is an AI-powered summarization website that extracts meaningful key points from multiple types of input including text, PDF, Word documents, and audio files. It is designed to help users quickly understand large or complex content by converting it into clear, concise, and customizable summaries.
+# Texer — AI Text Summarization Platform
 
-Unlike traditional summarizers that only shorten text, Texer focuses on context and relevance. Users can control the length of the summary, revisit previous summaries through history tracking, and rely on advanced AI reasoning powered by the Gemini API.
+Texer is an AI-powered web application that generates clear, concise summaries from large text inputs. It helps users quickly understand lengthy content by extracting key ideas and presenting them in a structured and readable format.
 
----
-
-## ✨ Features
-
-- 📂 Supports multiple input formats: text, PDF, DOC/DOCX, and audio
-- 📏 Customizable summary length based on user preference
-- 🧠 Context-aware key point extraction
-- 🕘 Summary history to view and reuse past summaries
-- 🔐 Powered by Gemini API for accurate and structured outputs
-- 🎨 Clean and minimal user interface
+Texer focuses on **clarity, relevance, and customization**, allowing users to control summary length and revisit previously generated summaries through a built-in history system.
 
 ---
 
-## 🚀 Why Texer Is Different
+# ✨ Features
 
-Most summarization tools focus only on reducing word count. NutShell focuses on understanding content.
-
-By combining multi-format input support, adjustable summary depth, and persistent summary history, Texer acts as a smart knowledge assistant rather than a basic text compressor. It adapts to different content types and user needs, making it ideal for students, professionals, and researchers.
-
----
-
-## 🛠️ Tech Stack
-
-- Frontend: Streamlit / HTML / CSS
-- Backend: Python
-- AI Model: Gemini API
-- File Processing: PDF, DOCX, and audio handling libraries
+* 🧠 **AI-powered summarization** using Large Language Models
+* 📏 **Custom summary length** (short, medium, detailed)
+* 🕘 **Summary history tracking** for revisiting previous results
+* ⚡ **Fast API-based summarization** with Groq LLM
+* 🎨 **Clean and simple interface** for easy usage
+* 🔐 Secure API key management using environment variables
 
 ---
 
-## ⚙️ Installation & Setup
+# 🚀 Why Texer Is Different
 
-1. Clone the repository:
-git clone https://github.com/DISHAPATIL2604/Texer.git
+Most summarization tools only reduce text length. Texer focuses on **understanding context and extracting meaningful information**.
 
-2. Navigate to the project directory:
-cd Texer
+By combining intelligent summarization with customizable output length and persistent history, Texer works more like a **smart reading assistant** rather than a simple text compressor.
 
-3. Install dependencies:
-pip install -r requirements.txt
+It is especially useful for:
 
-4. Add your Gemini API key as an environment variable.
-
-5. Run the application:
-streamlit run app.py
-
+* Students reviewing long study material
+* Professionals summarizing reports
+* Researchers scanning large documents quickly
 
 ---
 
-## 🔮 Future Enhancements
+# 🛠️ Tech Stack
 
-- User authentication
-- Cloud-based summary storage
-- Export summaries as PDF or TXT
-- Multilingual summarization
+Frontend
+
+* React / HTML / CSS
+
+Backend
+
+* Python
+* Flask API
+
+AI Model
+
+* Groq LLM (Llama 3)
+
+Other Tools
+
+* Python environment variables (.env)
+* JSON-based summary history storage
 
 ---
 
-## 📌 About
+# ⚙️ Installation & Setup
 
-Texer simplifies information by transforming text, documents, and audio into clear, customizable summaries — all in one place.
+### 1. Clone the repository
 
+```bash
+git clone https://github.com/DISHAPATIL2604/Texer--AI-Text-Summarizer.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Texer--AI-Text-Summarizer
+```
+
+### 3. Install backend dependencies
+
+```bash
+pip install -r backend/requirements.txt
+```
+
+### 4. Create environment file
+
+Create a `.env` file inside the **backend folder**:
+
+```
+GROQ_API_KEY=your_api_key_here
+```
+
+### 5. Run the backend server
+
+```bash
+python backend/app.py
+```
+
+### 6. Run the frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+---
+
+# 📂 Project Structure
+
+```
+Texer--AI-Text-Summarizer
+│
+├── backend
+│   ├── app.py
+│   ├── summarizer.py
+│   ├── history.json
+│   └── .env.example
+│
+├── frontend
+│   ├── src
+│   ├── public
+│   └── package.json
+│
+├── README.md
+└── .gitignore
+```
+
+---
+
+# 🔮 Future Enhancements
+
+* User authentication system
+* Cloud-based summary storage
+* Export summaries as PDF or TXT
+* Multi-language summarization
+* Document upload support (PDF, DOCX)
+
+---
+
+# 📌 About
+
+Texer is designed to simplify information by transforming long text into **clear, customizable summaries**, helping users save time and focus on the most important insights.
+
+---
+
+If you want, I can also help you add **three things that make GitHub AI projects look much more professional**:
+
+* project **demo screenshots**
+* **architecture diagram**
+* **API documentation section**
+
+These small additions make recruiters immediately take the project more seriously.
