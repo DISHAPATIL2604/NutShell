@@ -1,8 +1,8 @@
-# 🥜 NutShell — Intelligent Multi-Format Summarization
+# Texer — Intelligent Multi-Format Summarization
 
-NutShell is an AI-powered summarization website that extracts meaningful key points from multiple types of input including text, PDF, Word documents, and audio files. It is designed to help users quickly understand large or complex content by converting it into clear, concise, and customizable summaries.
+Texer is an AI-powered summarization website that extracts meaningful key points from multiple types of input including text, PDF, Word documents, and audio files. It is designed to help users quickly understand large or complex content by converting it into clear, concise, and customizable summaries.
 
-Unlike traditional summarizers that only shorten text, NutShell focuses on context and relevance. Users can control the length of the summary, revisit previous summaries through history tracking, and rely on advanced AI reasoning powered by the Gemini API.
+Unlike traditional summarizers that only shorten text, Texer focuses on context and relevance. Users can control the length of the summary, revisit previous summaries through history tracking, and rely on advanced AI reasoning powered by the Gemini API.
 
 ---
 
@@ -17,11 +17,11 @@ Unlike traditional summarizers that only shorten text, NutShell focuses on conte
 
 ---
 
-## 🚀 Why NutShell Is Different
+## 🚀 Why Texer Is Different
 
 Most summarization tools focus only on reducing word count. NutShell focuses on understanding content.
 
-By combining multi-format input support, adjustable summary depth, and persistent summary history, NutShell acts as a smart knowledge assistant rather than a basic text compressor. It adapts to different content types and user needs, making it ideal for students, professionals, and researchers.
+By combining multi-format input support, adjustable summary depth, and persistent summary history, Texer acts as a smart knowledge assistant rather than a basic text compressor. It adapts to different content types and user needs, making it ideal for students, professionals, and researchers.
 
 ---
 
@@ -37,10 +37,10 @@ By combining multi-format input support, adjustable summary depth, and persisten
 ## ⚙️ Installation & Setup
 
 1. Clone the repository:
-git clone https://github.com/DISHAPATIL2604/NutShell.git
+git clone https://github.com/DISHAPATIL2604/Texer.git
 
 2. Navigate to the project directory:
-cd NutShell
+cd Texer
 
 3. Install dependencies:
 pip install -r requirements.txt
@@ -64,5 +64,5 @@ streamlit run app.py
 
 ## 📌 About
 
-NutShell simplifies information by transforming text, documents, and audio into clear, customizable summaries — all in one place.
+Texer simplifies information by transforming text, documents, and audio into clear, customizable summaries — all in one place.
 
