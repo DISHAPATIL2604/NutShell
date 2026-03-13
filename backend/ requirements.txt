@@ -1,0 +1,7 @@
+flask
+flask-cors
+groq
+pypdf
+python-docx
+speechrecognition
+pydub
